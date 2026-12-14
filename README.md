@@ -1,7 +1,7 @@
 <div align="center">
 
-# Hi 👋, I'm Gajula Deepak
-### AI & ML Engineer | RAG & Agentic Systems | Cloud & Backend Developer
+# DEEPAK: UNBOUND
+### Gajula Deepak • AI & ML Engineer • RAG & Agentic Systems • Cloud & Backend Developer
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/deepak-reddy-463753269)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:deepakreddy162@gmail.com)
@@ -11,17 +11,17 @@
 
 ---
 
-### 👨‍💻 About Me
-- 🎓 **M.Tech in Computer Science & Engineering (AI & ML)** — Aurora Deemed to be University, Hyderabad
-- 💼 **Experience:** Data Science & AI Intern at **ConglomerateIT Services** | Cloud Engineer Intern at **Rejolt EdTech**
-- 🔬 **Focus Areas:** Retrieval-Augmented Generation (RAG), AI Safety & Governance, Multi-Agent Systems, and Cloud-Native MLOps
-- ☁️ **Oracle Certified:** OCI 2025 Generative AI Professional | OCI AI Vector Search Professional | OCI AI Foundations Associate
-- 📝 **Published Researcher:** *"Sentimental Analysis App with MLOps"* (IJERST, Oct 2026)
-- 🌱 **Currently Exploring:** Trustworthy, uncertainty-aware AI systems and scalable LLM evaluation frameworks
+### About Me
+- **Education:** M.Tech in Computer Science & Engineering (AI & ML), Aurora Deemed to be University, Hyderabad
+- **Internships:** Data Science & AI Intern at ConglomerateIT Services | Cloud Engineer Intern at Rejolt EdTech
+- **Core Focus:** Retrieval-Augmented Generation (RAG), AI Safety & Governance, Multi-Agent Systems, and Cloud-Native MLOps
+- **Certifications:** OCI 2025 Generative AI Professional | OCI AI Vector Search Professional | OCI AI Foundations Associate
+- **Publication:** *"Sentimental Analysis App with MLOps"* — IJERST (Oct 2026)
+- **Research Interests:** Trustworthy, uncertainty-aware AI systems and scalable LLM evaluation
 
 ---
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 **Languages & Backend**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -54,32 +54,28 @@
 
 ---
 
-### 🚀 Featured Projects
+### Featured Projects
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **[AQLYNTOR v12.0](https://github.com/DeepakGIT-CYBER/AQLYNTOR)** | AI security gateway and PII governance framework featuring RAG PII masking, automated red-teaming sandboxes, and Prometheus telemetry. | `FastAPI`, `RAG`, `Docker`, `Prometheus`, `GitHub Actions` |
-| **[AEGIS 3.0](https://github.com/DeepakGIT-CYBER)** | Open-source AI research and evaluation workbench featuring SHIELD LAB, Companion Lab, Memory & Control, and Governance Hub modules. | `Python`, `FastAPI`, `Ollama`, `Next.js`, `TypeScript`, `SQLite` |
-| **[Zepto Support Assistant](https://github.com/DeepakGIT-CYBER)** | Policy-oriented Retrieval-Augmented Generation (RAG) assistant engineered for accurate, context-grounded customer support resolution. | `Python`, `FastAPI`, `LangGraph`, `ChromaDB` |
-| **[EcoTwin AI](https://github.com/DeepakGIT-CYBER)** | Multi-agent digital twin framework designed for smart-city risk prediction and sustainable urban decision support. | `Python`, `Multi-Agent AI`, `Data Pipelines` |
-| **[Sentiment Analysis MLOps App](https://github.com/DeepakGIT-CYBER)** | Production sentiment classification web app and REST API backed by automated CI/CD workflows (featured in IJERST peer-reviewed publication). | `Python`, `FastAPI`, `TextBlob`, `CI/CD` |
+| **[AQLYNTOR v12.0](https://github.com/DeepakGIT-CYBER/AQLYNTOR)** | AI security gateway and PII governance framework with RAG PII masking, automated red-teaming sandboxes, and Prometheus telemetry. | `FastAPI`, `RAG`, `Docker`, `Prometheus`, `GitHub Actions` |
+| **[AEGIS 3.0](https://github.com/DeepakGIT-CYBER)** | AI research and evaluation workbench featuring SHIELD LAB, Companion Lab, Memory & Control, and Governance Hub modules. | `Python`, `FastAPI`, `Ollama`, `Next.js`, `TypeScript`, `SQLite` |
+| **[Zepto Support Assistant](https://github.com/DeepakGIT-CYBER)** | Policy-oriented Retrieval-Augmented Generation (RAG) assistant built for context-grounded customer support resolution. | `Python`, `FastAPI`, `LangGraph`, `ChromaDB` |
+| **[EcoTwin AI](https://github.com/DeepakGIT-CYBER)** | Multi-agent digital twin framework for smart-city risk prediction and sustainable urban decision support. | `Python`, `Multi-Agent AI`, `Data Pipelines` |
+| **[Sentiment Analysis MLOps App](https://github.com/DeepakGIT-CYBER)** | Sentiment classification web application and REST API with automated CI/CD workflows (IJERST, Oct 2026). | `Python`, `FastAPI`, `TextBlob`, `CI/CD` |
 
 ---
 
-### 📊 GitHub Analytics
+### GitHub Analytics
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=DeepakGIT-CYBER&show_icons=true&theme=tokyonight&hide_border=false"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DeepakGIT-CYBER&layout=compact&langs_count=8&theme=tokyonight"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DeepakGIT-CYBER&theme=tokyonight" alt="GitHub Streak"/>
+  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=DeepakGIT-CYBER&theme=tokyonight" alt="GitHub Streak"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DeepakGIT-CYBER&layout=compact&langs_count=8&theme=tokyonight" alt="Most Used Languages"/>
 </div>
 
 ---
 
-### 📫 Connect With Me
-- 📧 **Email:** [deepakreddy162@gmail.com](mailto:deepakreddy162@gmail.com)
-- 🔗 **LinkedIn:** [linkedin.com/in/deepak-reddy-463753269](https://www.linkedin.com/in/deepak-reddy-463753269)
-- 📍 **Location:** Hyderabad, Telangana, India
+### Contact
+- **Email:** [deepakreddy162@gmail.com](mailto:deepakreddy162@gmail.com)
+- **LinkedIn:** [linkedin.com/in/deepak-reddy-463753269](https://www.linkedin.com/in/deepak-reddy-463753269)
+- **Location:** Hyderabad, Telangana, India
